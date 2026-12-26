@@ -4,7 +4,7 @@ from pyproj import CRS
 
 
 comunal = gpd.read_file(
-    "shp-apc2023-r05/SHP_APC2023_R05/Comunal.shp")
+    "Clases\Clase_3\shp-apc2023-r05\SHP_APC2023_R05\Comunal.shp")
 
 # 1. Estructura de los datos
 print(type(comunal), comunal.shape)
