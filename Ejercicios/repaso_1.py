@@ -1,7 +1,7 @@
-import pandas as pd
+lista = [1,2,3,4,5,6,7]
 
-# Cargar el archivo CSV en un DataFrame
-df = pd.read_csv("Clases/Clase_2/Datos_Compositados_12Metros.csv")
+#lista filtrada 
 
-# Mostrar las primeras filas del DataFrame
-print(df.head())
+list(filter(lambda x: x>5, lista ))
+
+print(lista)
